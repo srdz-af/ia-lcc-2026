@@ -2,6 +2,10 @@
 
 Sistema RAG con Streamlit, FastAPI, ChromaDB y Google AI. La interfaz nunca accede directamente a ChromaDB ni a Google AI: todo pasa por FastAPI.
 
+## Presentación
+
+- [Video de presentación](https://drive.google.com/file/d/1e8sjEnIjOi75BDqMAloMxL0ykC4kl1MA/view?usp=sharing) (también disponible en [video.md](video.md))
+
 ## Arquitectura
 
 ```text
