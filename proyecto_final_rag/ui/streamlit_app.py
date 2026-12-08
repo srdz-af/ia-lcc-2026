@@ -12,9 +12,8 @@ load_dotenv()
 API_URL = os.getenv("API_URL", "http://localhost:8000")
 
 PRESET_QUESTIONS = [
-    ("Embeddings", "¿Qué es un embedding?"),
-    ("ChromaDB", "¿Qué hace ChromaDB?"),
-    ("Fuera de dominio", "¿Cuál es la receta de una paella?"),
+    ("Portal 2", "¿Quién desarrolló Portal 2 y en qué consiste su jugabilidad?"),
+    ("Zelda: BotW", "¿Cómo reinventa Breath of the Wild el diseño de mundo abierto?"),
 ]
 
 
@@ -735,7 +734,7 @@ def main() -> None:
     question = st.text_area(
         "PREGUNTA AL CORPUS",
         key="question_input",
-        placeholder="¿Qué explica el corpus sobre embeddings?",
+        placeholder="Ej. ¿Quién creó Tetris o qué mecánicas innovó Super Mario 64?",
         height=110,
     )
 
